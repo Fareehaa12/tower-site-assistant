@@ -1,0 +1,13 @@
+# Module 8 - Tower Site Support Assistant (based on the trainer's requirements_module8.txt)
+langchain>=1.2,<2
+langgraph>=1.1,<2
+langchain-community>=0.4,<0.5
+langchain-google-genai>=4.0,<5
+langchain-text-splitters>=1.0,<2
+faiss-cpu>=1.11,<2
+rank-bm25==0.2.2
+flashrank==0.2.10
+pillow>=11,<13
+pandas>=2.2,<4
+python-dotenv>=1,<2
+streamlit>=1.40,<2
